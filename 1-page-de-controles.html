@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Tester mon site</title>
+<meta name="claude:search" content="Page en français pour contrôler la sécurité de son propre site web. On colle l'adresse, puis un bouton par contrôle ouvre un service gratuit et reconnu, avec l'adresse déjà remplie quand c'est possible. Chaque ligne explique ce qui est vérifié et comment lire le résultat. Fond blanc, gros titres noirs, boutons rouges.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f4f4f4);--grey:light-dark(#5c5c5c,#a9a9a9);--line:light-dark(#cfcfcf,#3a3a3a);--red:#e4002b;--soft:light-dark(#f1f1f1,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+header{background:var(--red);color:#fff;padding-block:clamp(24px,4vw,48px)}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0 0 10px}
+h1,h2,h3{font-stretch:112%;font-weight:800}
+h2{font-size:clamp(24px,3.5vw,34px);line-height:1.1;margin:0 0 16px}
+h3{font-size:21px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 10px;max-width:68ch}
+label{font-weight:700;display:block;margin:20px 0 6px}
+.f{display:flex;flex-wrap:wrap;gap:10px}
+input{flex:1 1 240px;font:inherit;font-size:18px;min-height:52px;padding:0 14px;border:0;border-radius:0;background:#fff;color:#000}
+button,.go{font:inherit;font-weight:700;min-height:48px;padding:12px 18px;border:0;cursor:pointer;border-radius:0;text-decoration:none;display:inline-block;text-align:center}
+header button{background:#000;color:#fff}
+header button.t{background:none;text-decoration:underline;padding-inline:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header :focus-visible{outline-color:#000;box-shadow:0 0 0 3px #fff}
+#m{margin:12px 0 0;font-weight:600;min-height:1.5em}
+section{padding-block:clamp(28px,4vw,56px)}
+.c{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:8px 40px;border-top:3px solid var(--ink);padding-block:20px 24px}
+.c p b{font-weight:700}.c small,.n{color:var(--grey);font-size:14px}
+.a{display:flex;flex-direction:column;gap:10px}
+.go{background:var(--red);color:#fff}.go:not([href]){background:var(--soft);color:var(--grey);cursor:not-allowed}
+.a label{margin:0;font-size:14px;font-weight:600}
+select{font:inherit;width:100%;min-height:44px;margin-top:4px;padding:0 8px;background:var(--bg);color:var(--ink);border:1px solid var(--grey);border-radius:0}
+.s{background:var(--soft)}
+.s .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 56px}
+ul{margin:0;padding-left:20px}li{margin-bottom:8px}
+@media(max-width:700px){.c{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><div class="w"><h1>Tester mon site</h1>
+<p>Collez l'adresse de votre site, puis lancez les contrôles un par un. Ils sont gratuits et sans inscription. Ils ne modifient rien sur le site.</p>
+<form id="f"><label for="u">Adresse de votre site</label><div class="f"><input id="u" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="example.com"><button>Préparer les contrôles</button><button type="button" class="t" id="x">Effacer</button></div></form>
+<p id="m" role="status">Ne testez que votre site, ou un site dont le propriétaire est d'accord.</p></div></header>
+<main><section class="w"><h2>Les contrôles</h2><div id="l"></div>
+<p class="n">L'adresse et vos résultats notés restent dans ce navigateur. Quand vous ouvrez un contrôle, l'adresse est envoyée au service choisi.</p></section>
+<section class="s"><div class="w"><div><h2>Que faire du résultat</h2><ul>
+<li>Commencez par une alerte de virus ou de site dangereux : c'est la seule vraie urgence.</li>
+<li>Corrigez ensuite le certificat, puis les en-têtes de sécurité.</li>
+<li>Envoyez le lien du rapport à la personne qui gère le site ou à l'hébergeur : la plupart des corrections sont des réglages du serveur.</li>
+<li>Relancez le même contrôle après la correction. Un ancien résultat peut rester affiché un moment.</li></ul></div>
+<div><h2>Ce que ces contrôles ne voient pas</h2><ul>
+<li>Un mot de passe trop simple ou déjà volé.</li>
+<li>Une faille dans le code du site, un formulaire ou l'espace d'administration.</li>
+<li>Un fichier piégé caché sur le serveur.</li></ul>
+<p>Une bonne note ne prouve donc pas que le site est inattaquable. Gardez aussi une sauvegarde, des mises à jour régulières et la double authentification chez l'hébergeur.</p></div></div></section></main>
+<script>{
+const T=[
+["ssl","Certificat et chiffrement","SSL Labs","la connexion sécurisée (le cadenas) : certificat valide, versions récentes, réglages solides.","A ou A+ est bon. B demande un réglage. C à F, ou T (certificat non reconnu), est à corriger. Comptez quelques minutes. Si le propriétaire a refusé les tests, le service le dit.","Résultat gardé hors des listes publiques du service.",d=>`https://www.ssllabs.com/ssltest/analyze.html?d=${d}&hideResults=on`],
+["hdr","En-têtes de sécurité","Security Headers","les consignes que le site donne au navigateur pour bloquer certaines attaques.","A est bon. Un D ou un F est fréquent : ce sont des protections absentes, pas la preuve d'un piratage.","Résultat gardé hors des listes publiques du service.",d=>`https://securityheaders.com/?q=${d}&hide=on&followRedirects=on`],
+["mdn","Réglages du site","HTTP Observatory de Mozilla (MDN)","les en-têtes, les cookies et le passage automatique en connexion sécurisée, avec une explication par point.","La note va de F à A+. Lisez d'abord les lignes marquées en échec.","Attention : l'historique des notes d'un site est consultable par tous.",d=>`https://developer.mozilla.org/en-US/observatory/analyze?host=${d}`],
+["mal","Virus et listes noires","Sucuri SiteCheck","les virus visibles depuis l'extérieur, les listes noires et les logiciels dépassés.","Aucun virus et aucune liste noire : c'est bon. Une alerte est à traiter tout de suite avec l'hébergeur.","Le service ne précise pas si le résultat est public.",d=>`https://sitecheck.sucuri.net/results/${d}`],
+["net","Normes Internet modernes","Internet.nl","IPv6, signature du nom de domaine (DNSSEC), connexion sécurisée et options de sécurité.","Le score est sur 100 %. Un score moyen est courant. Regardez surtout la partie HTTPS. Le rapport est en anglais ou en néerlandais.","Attention : le rapport a un lien permanent, que toute personne ayant le lien peut ouvrir.",d=>`https://internet.nl/site/${d}/`]
+];
+const $=i=>document.getElementById(i),K="tests-site-v1";let S={u:"",r:{}};
+try{const o=JSON.parse(localStorage.getItem(K));if(o&&typeof o.u=="string")S={u:o.u,r:o.r||{}}}catch{}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
+$("l").innerHTML=T.map(([i,t,s,v,r,p])=>`<article class="c"><div><h3>${t}</h3><p>${s} vérifie ${v}</p><p><b>Lire le résultat.</b> ${r}</p><small>${p}</small></div><div class="a"><a class="go" id="g-${i}" target="_blank" rel="noopener noreferrer">Lancer le contrôle</a><label for="r-${i}">Mon résultat<select id="r-${i}"><option value="">Pas encore fait</option><option value="ok">Bon</option><option value="ko">À corriger</option></select></label></div></article>`).join("");
+function host(s){s=s.trim();if(!s)return"";try{const h=new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(s)?s:"https://"+s);if(!/^https?:$/.test(h.protocol))return null;const n=h.hostname.replace(/\.$/,"");return n.length<254&&/^([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z][a-z0-9-]*[a-z0-9]$/.test(n)&&!/\.(local|localhost|internal|lan|home)$/.test(n)?n:null}catch{return null}}
+function show(){const d=host($("u").value);
+for(const t of T){const a=$("g-"+t[0]);if(d){a.href=t[6](encodeURIComponent(d));a.removeAttribute("aria-disabled")}else{a.removeAttribute("href");a.setAttribute("aria-disabled","true")}}
+$("m").textContent=d?`Prêt pour ${d}. Ne testez que votre site, ou un site dont le propriétaire est d'accord.`:d===null?"Cette adresse n'est pas valable. Exemple : example.com":"Ne testez que votre site, ou un site dont le propriétaire est d'accord.";return d}
+$("u").value=S.u;for(const t of T){const e=$("r-"+t[0]);e.value=S.r[t[0]]||"";e.onchange=()=>{S.r[t[0]]=e.value;save()}}
+$("u").oninput=()=>{S.u=$("u").value;save();show()};
+$("f").onsubmit=e=>{e.preventDefault();if(show())$("l").scrollIntoView({block:"start"})};
+$("x").onclick=()=>{S={u:"",r:{}};save();$("u").value="";for(const t of T)$("r-"+t[0]).value="";show();$("u").focus()};
+show()}</script></body></html>

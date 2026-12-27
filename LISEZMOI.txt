@@ -1,0 +1,32 @@
+PACK DE TESTS POUR SON SITE WEB
+
+Trois façons de contrôler votre site, de la plus simple à la plus complète.
+Tout est gratuit. Rien n'est modifié sur le site.
+
+RÈGLE : ne testez que votre propre site, ou un site dont le propriétaire vous
+a donné son accord.
+
+1. LA PAGE (sans rien installer)
+   Ouvrez 1-page-de-controles.html dans votre navigateur.
+   Collez l'adresse, puis lancez les cinq contrôles un par un.
+   Chaque bouton ouvre un service connu, qui reçoit l'adresse du site.
+   La page indique quand le résultat peut être vu par d'autres.
+
+2. LE SCRIPT (Python 3.9 ou plus)
+   Ouvrez un terminal dans ce dossier et tapez :
+       Windows :      py 2-controle.py example.com
+       Mac / Linux :  python3 2-controle.py example.com
+   Remplacez example.com par votre site.
+   Le résultat s'affiche et s'enregistre dans rapport.txt.
+   Le script ne contacte que votre site.
+
+3. LE PROMPT (avec une IA)
+   Ouvrez 3-prompt.txt et copiez tout dans l'IA de votre choix.
+   Complétez les deux premières lignes. Il faut une IA capable d'ouvrir des
+   pages web. Vous pouvez aussi lui coller le contenu de rapport.txt.
+   Une IA peut se tromper : vérifiez un point avant de changer un réglage.
+
+CE QUE LE PACK NE VOIT PAS
+Un mot de passe trop simple, une faille dans l'espace d'administration ou un
+fichier piégé caché sur le serveur. Un bon résultat ne prouve pas que le site
+est inattaquable.

@@ -2,6 +2,10 @@
 
 Outils, méthodes et films pour la vidéo, la 3D, le son et le jeu. Prix et licences à vérifier sur les liens officiels avant usage.
 
+Si ce texte est coupé par ton outil, lis plutôt ces parties, qui contiennent les mêmes fiches :
+- https://raw.githubusercontent.com/cKyeros/pack-tests-site/main/base-1.md
+- https://raw.githubusercontent.com/cKyeros/pack-tests-site/main/base-2.md
+
 ## Montage et tournage
 
 ### OpenReel : montage vidéo dans le navigateur
